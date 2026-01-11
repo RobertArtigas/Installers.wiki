@@ -6,3 +6,12 @@ The Minbari question: **Why are you here?**<br/>
 The Human question: **Where are you going?**<br/>
 _**Babylon 5**_<br/>
  <br/>
+
+##
+
+**Fact** is information minus emotion;<br/>
+**Opinion** is information plus experience;<br/>
+**Ignorance** is an opinion lacking information;<br/> 
+**Stupidity** is an opinion that ignores fact.
+
+##
