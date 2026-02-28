@@ -2,7 +2,7 @@
 ## AI
 
  * ChatGPT
-  * [Session Memory](%5BA%5D-ChatGPT:-Session-Memory)
+   * [Session Memory](%5BA%5D-ChatGPT:-Session-Memory)
    
 ## Clarion
 
