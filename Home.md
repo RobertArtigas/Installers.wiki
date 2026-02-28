@@ -7,7 +7,7 @@
 ## Clarion
 
  * Clarion
-  * [Setup AI]
+   * [Setup AI](https://github.com/RobertArtigas/Installers/wiki/%5BB%5D-Clarion-AI-assisted)
 
 ##
 
