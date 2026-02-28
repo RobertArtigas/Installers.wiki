@@ -1,6 +1,13 @@
 
- * A: [AI]()
- * B: [Clarion]()
+## AI
+
+ * ChatGPT
+  * [Session Memory](%5BA%5D-ChatGPT:-Session-Memory)
+   
+## Clarion
+
+ * Clarion
+  * [Setup AI]
 
 ##
 
