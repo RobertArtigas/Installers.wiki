@@ -2,7 +2,7 @@
 ## AI
 
  * ChatGPT
-   * [Session Memory](%5BA%5D-ChatGPT:-Session-Memory)
+   * [Session Memory](https://github.com/RobertArtigas/Installers/wiki/%5BA%5D-ChatGPT:-Session-Memory)
    
 ## Clarion
 
