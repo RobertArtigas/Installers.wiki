@@ -145,3 +145,12 @@ Complete Exact Prompt:
 
 Give me a set of instructions to save current memory preferences to disk with a name after I am done with a session and to restore memory with this named disk file when I start a session, so I can preserve preferences for different projects. Create an MD file for download
 -->
+
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
+[Wiki](https://github.com/RobertArtigas/Installers/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
