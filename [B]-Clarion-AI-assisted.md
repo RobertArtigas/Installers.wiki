@@ -814,3 +814,12 @@ Without `[CALLS]`, procedures called only from embed source code appear as "unre
 ---
 
 *This document was compiled during active development of a multi-app Clarion system with SQL Server integration. All issues described were encountered, debugged, and resolved in practice.*
+
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
+[Wiki](https://github.com/RobertArtigas/Installers/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
