@@ -143,5 +143,5 @@ File Name: Session_Memory_Save_Restore_Instructions_v1.md
 
 Complete Exact Prompt:
 
-Give me a set of instructions to save current memory preferences to disk with a name after I am done with a session and and to restore memory with this name disk file when I start a session,, so I can preserve preferences  for different projects. Create ab MD file for download
+Give me a set of instructions to save current memory preferences to disk with a name after I am done with a session and to restore memory with this named disk file when I start a session, so I can preserve preferences for different projects. Create an MD file for download
 -->
