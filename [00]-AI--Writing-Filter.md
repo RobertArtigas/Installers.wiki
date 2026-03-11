@@ -582,3 +582,11 @@ AI tells evolve as models update. Review and update this filter quarterly. Patte
 *This filter was developed through extensive testing across newsletters, coaching content, presentations, and business writing. It works with any AI writing tool and any genre of professional or personal writing.*
 
 
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
+[Wiki](https://github.com/RobertArtigas/Installers/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
