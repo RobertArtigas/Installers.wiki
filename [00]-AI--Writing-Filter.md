@@ -590,3 +590,18 @@ AI tells evolve as models update. Review and update this filter quarterly. Patte
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+"Mere rate of shipping new features is a surprisingly accurate predictor of startup success. The startups that do things slowly don't do them any better. Just slower." <br/>
+**- [Paul Graham](https://en.wikipedia.org/wiki/Paul_Graham_(programmer)), co-founder of Y Combinator (among other things)** <br/>
+ 
+##
+
+"In philosophy, politics, and business, too, arguing over process has become a way to endlessly defer making concrete plans for a better future." <br/>
+**- Peter Thiel, Blake Masters in their book "Zero to One"** <br/>
+ 
+##
+
+"Imagine you’re part of a construction crew facing more requests for repairs than you could ever complete. And you know you’ll be evaluated partly on how many of those requests you complete. Which jobs would you prioritize? The easy ones, of course. The quick fixes." <br/>
+**- Dan Heath, in his book "Upstream"** <br/>
+
