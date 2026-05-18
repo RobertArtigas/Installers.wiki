@@ -5,19 +5,12 @@
 ## Contents
 
 - Introduction
-- 3
 - Fundamentals
-- 4
 - Planning and design
-- 7
 - Testing and iteration
-- 14
 - Distribution and sharing
-- 18
 - Patterns and troubleshooting
-- 21
 - Resources and references
-- 28
 
 ---
 
