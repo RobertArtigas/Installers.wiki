@@ -32,18 +32,19 @@ planning and structure to testing and distribution. Whether you're building a
 skill for yourself, your team, or for the community, you'll find practical patterns
 and real-world examples throughout.
 
- <br/>
 What you'll learn:
+
 * Technical requirements and best practices for skill structure
 * Patterns for standalone skills and MCP-enhanced workflows
 * Patterns we've seen work well across different use cases
 * How to test, iterate, and distribute your skills
- <br/>
+
 Who this is for:
+
 * Developers who want Claude to follow specific workflows consistently
 * Power users who want Claude to follow specific workflows
 * Teams looking to standardize how Claude works across their organization
- <br/>
+
 
 Two Paths Through This Guide
 Building standalone skills? Focus on Fundamentals, Planning and Design, and
