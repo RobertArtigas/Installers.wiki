@@ -464,10 +464,6 @@ level system works.)
 
 ---
 
-# Chapter 3 Testing and iteration
-
----
-
 # Chapter 3: Testing and iteration
 
 Skills can be tested at varying levels of rigor depending on your needs:
@@ -599,10 +595,6 @@ Execution issues:
 
 ---
 
-# Chapter 4 Distribution and sharing
-
----
-
 # Chapter 4: Distribution and sharing
 
 Skills make your MCP integration more complete. As users compare connectors,
@@ -708,10 +700,6 @@ Highlight the MCP + skills story:
 "Our MCP server gives Claude access to your Linear projects.
 Our skills teach Claude your team's sprint planning workflow.
 Together, they enable AI-powered project management."
-
----
-
-# Chapter 5 Patterns and troubleshooting
 
 ---
 
