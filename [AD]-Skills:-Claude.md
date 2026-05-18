@@ -34,24 +34,27 @@ and real-world examples throughout.
 
  <br/>
 What you'll learn:
-•	 Technical requirements and best practices for skill structure
-•	 Patterns for standalone skills and MCP-enhanced workflows
-•	 Patterns we've seen work well across different use cases
-•	 How to test, iterate, and distribute your skills
+* Technical requirements and best practices for skill structure
+* Patterns for standalone skills and MCP-enhanced workflows
+* Patterns we've seen work well across different use cases
+* How to test, iterate, and distribute your skills
  <br/>
 Who this is for:
-•	 Developers who want Claude to follow specific workflows consistently
-•	 Power users who want Claude to follow specific workflows
-•	 Teams looking to standardize how Claude works across their organization
+* Developers who want Claude to follow specific workflows consistently
+* Power users who want Claude to follow specific workflows
+* Teams looking to standardize how Claude works across their organization
  <br/>
+
 Two Paths Through This Guide
 Building standalone skills? Focus on Fundamentals, Planning and Design, and
 category 1-2. Enhancing an MCP integration? The "Skills + MCP" section and
 category 3 are for you. Both paths share the same technical requirements, but
 you choose what's relevant to your use case.
+
 What you'll get out of this guide: By the end, you'll be able to build a functional
 skill in a single sitting. Expect about 15-30 minutes to build and test your first
 working skill using the skill-creator.
+
 Let's get started.
 
 ---
