@@ -382,7 +382,6 @@ description: [...]
 ### Step 1: [First Major Step]
 Clear explanation of what happens.
 ### Example:
-
 ```bash
 python scripts/fetch_data.py --project-id PROJECT_ID
 Expected output: [describe what success looks like]
@@ -395,6 +394,8 @@ Actions:
 2.	 Create new campaign with provided parameters
 Result: Campaign created with confirmation link
 (Add more examples as needed)
+
+
 ## Troubleshooting
 
 ### Error: [Common error message]
