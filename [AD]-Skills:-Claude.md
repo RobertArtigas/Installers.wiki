@@ -317,6 +317,8 @@ metadata:
 author: ProjectHub
 version: 1.0.0 mcp-server: projecthub
 ```
+
+
 ### Security restrictions
 
 Forbidden in frontmatter:
