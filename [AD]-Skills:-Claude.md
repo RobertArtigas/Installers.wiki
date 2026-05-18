@@ -31,6 +31,7 @@ This guide covers everything you need to know to build effective skills - from
 planning and structure to testing and distribution. Whether you're building a
 skill for yourself, your team, or for the community, you'll find practical patterns
 and real-world examples throughout.
+
  <br/>
 What you'll learn:
 •	 Technical requirements and best practices for skill structure
@@ -64,26 +65,34 @@ A skill is a folder containing:
 •	 scripts/ (optional): Executable code (Python, Bash, etc.)
 •	 references/ (optional): Documentation loaded as needed
 •	 assets/ (optional): Templates, fonts, icons used in output
+
 ## Core design principles
 
 Progressive Disclosure
+
 Skills use a three-level system:
-•	 First level (YAML frontmatter): Always loaded in Claude's system prompt.
+* First level (YAML frontmatter): Always loaded in Claude's system prompt.
 Provides just enough information for Claude to know when each skill should
 be used without loading all of it into context.
-•	 Second level (SKILL.md body): Loaded when Claude thinks the skill is
+* Second level (SKILL.md body): Loaded when Claude thinks the skill is
 relevant to the current task. Contains the full instructions and guidance.
-•	 Third level (Linked files): Additional files bundled within the skill directory
+* Third level (Linked files): Additional files bundled within the skill directory
 that Claude can choose to navigate and discover only as needed.
 This progressive disclosure minimizes token usage while maintaining
 specialized expertise.
+
 Composability
+
 Claude can load multiple skills simultaneously. Your skill should work well
 alongside others, not assume it's the only capability available.
+
 Portability
+
 Skills work identically across Claude.ai, Claude Code, and API. Create a skill once
 and it works across all surfaces without modification, provided the environment
 supports any dependencies the skill requires.
+
+
 ## For MCP Builders: Skills + Connectors
 
 💡 Building standalone skills without MCP? Skip to Planning and Design - you can
@@ -91,6 +100,7 @@ always return here later.
 If you already have a working MCP server, you've done the hard part. Skills are
 the knowledge layer on top - capturing the workflows and best practices you
 already know, so Claude can apply them consistently.
+
 The kitchen analogy
 MCP provides the professional kitchen: access to tools, ingredients, and
 equipment.
@@ -114,6 +124,7 @@ Captures workflows and best practices
 What Claude can do
 How Claude should do it
 Why this matters for your MCP users
+
  <br/>
 Without skills:
 •	 Users connect your MCP but don't know what to do next
@@ -121,6 +132,7 @@ Without skills:
 •	 Each conversation starts from scratch
 •	 Inconsistent results because users prompt differently each time
 •	 Users blame your connector when the real issue is workflow guidance
+
  <br/>
 With skills:
 •	 Pre-built workflows activate automatically when needed
