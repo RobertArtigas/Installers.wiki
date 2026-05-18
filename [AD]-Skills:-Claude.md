@@ -254,6 +254,7 @@ guidance?
 
 ### File structure
 
+```
 your-skill-name/
 ├── SKILL.md              # Required - main skill file
 ├── scripts/              # Optional - executable code
@@ -264,6 +265,7 @@ your-skill-name/
 │   └── examples/ # Example
 └── assets/              # Optional - templates, etc.
 └── report-template.md # Example
+```
 
 ## Critical rules
 
