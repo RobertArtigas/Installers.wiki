@@ -31,15 +31,18 @@ This guide covers everything you need to know to build effective skills - from
 planning and structure to testing and distribution. Whether you're building a
 skill for yourself, your team, or for the community, you'll find practical patterns
 and real-world examples throughout.
+ <br/>
 What you'll learn:
 •	 Technical requirements and best practices for skill structure
 •	 Patterns for standalone skills and MCP-enhanced workflows
 •	 Patterns we've seen work well across different use cases
 •	 How to test, iterate, and distribute your skills
+ <br/>
 Who this is for:
 •	 Developers who want Claude to follow specific workflows consistently
 •	 Power users who want Claude to follow specific workflows
 •	 Teams looking to standardize how Claude works across their organization
+ <br/>
 Two Paths Through This Guide
 Building standalone skills? Focus on Fundamentals, Planning and Design, and
 category 1-2. Enhancing an MCP integration? The "Skills + MCP" section and
@@ -49,10 +52,6 @@ What you'll get out of this guide: By the end, you'll be able to build a functio
 skill in a single sitting. Expect about 15-30 minutes to build and test your first
 working skill using the skill-creator.
 Let's get started.
-
----
-
-# Chapter 1 Fundamentals
 
 ---
 
@@ -115,21 +114,19 @@ Captures workflows and best practices
 What Claude can do
 How Claude should do it
 Why this matters for your MCP users
+ <br/>
 Without skills:
 •	 Users connect your MCP but don't know what to do next
 •	 Support tickets asking "how do I do X with your integration"
 •	 Each conversation starts from scratch
 •	 Inconsistent results because users prompt differently each time
 •	 Users blame your connector when the real issue is workflow guidance
+ <br/>
 With skills:
 •	 Pre-built workflows activate automatically when needed
 •	 Consistent, reliable tool usage
 •	 Best practices embedded in every interaction
 •	 Lower learning curve for your integration
-
----
-
-# Chapter 2 Planning and design
 
 ---
 
