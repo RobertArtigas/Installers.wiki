@@ -1005,14 +1005,11 @@ Solutions:
 
 ---
 
-# Chapter 6 Resources and references
-
----
-
 # Chapter 6: Resources and references
 
 If you're building your first skill, start with the Best Practices Guide, then
 reference the API docs as needed.
+
 ## Official Documentation
 
 ### Anthropic Resources:
@@ -1021,6 +1018,7 @@ reference the API docs as needed.
 •	 Skills Documentation
 •	 API Reference
 •	 MCP Documentation
+
 ### Blog Posts:
 
 •	 Introducing Agent Skills
@@ -1029,11 +1027,13 @@ reference the API docs as needed.
 •	 How to Create Skills for Claude
 •	 Building Skills for Claude Code
 •	 Improving Frontend Design through Skills
+
 ## Example skills
 
 Public skills repository:
 •	 GitHub: anthropics/skills
 •	 Contains Anthropic-created skills you can customize
+
 ## Tools and Utilities
 
 ### skill-creator skill:
@@ -1042,15 +1042,18 @@ Public skills repository:
 •	 Can generate skills from descriptions
 •	 Reviews and provides recommendations
 •	 Use: "Help me build a skill using skill-creator"
+
 ### Validation:
 
 •	 skill-creator can assess your skills
 •	 Ask: "Review this skill and suggest improvements"
+
 ## Getting Support
 
 ### For Technical Questions:
 
 •	 General questions: Community forums at the Claude Developers Discord
+
 ### For Bug Reports:
 
 •	 GitHub Issues: anthropics/skills/issues
@@ -1063,12 +1066,14 @@ Public skills repository:
 Use this checklist to validate your skill before and after upload. If you want
 a faster start, use the skill-creator skill to generate your first draft, then run
 through this list to make sure you haven't missed anything.
+
 ### Before you start
 
 Identified 2-3 concrete use cases
 Tools identified (built-in or MCP)
 Reviewed this guide and example skills
 Planned folder structure
+
 ### During development
 
 Folder named in kebab-case
@@ -1081,6 +1086,7 @@ Instructions are clear and actionable
 Error handling included
 Examples provided
 References clearly linked
+
 ### Before upload
 
 Tested triggering on obvious tasks
@@ -1089,6 +1095,7 @@ Verified doesn't trigger on unrelated topics
 Functional tests pass
 Tool integration works (if applicable)
 Compressed as .zip file
+
 ### After upload
 
 Test in real conversations
@@ -1108,6 +1115,7 @@ name: skill-name-in-kebab-case
 description: What it does and when to use it. Include specific
 trigger phrases.
 ---
+
 ## All optional fields
 
 name: skill-name
@@ -1130,6 +1138,7 @@ support: support@example.com
 •	 Any standard YAML types (strings, numbers, booleans, lists, objects)
 •	 Custom metadata fields
 •	 Long descriptions (up to 1024 characters)
+
 ### Forbidden:
 
 •	 XML angle brackets (< >) - security restriction
