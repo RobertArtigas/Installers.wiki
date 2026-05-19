@@ -560,3 +560,17 @@ Give me an MD file for to be able to download for the book Artificial Intelligen
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Do what gives you power. Do what gives you a paycheck. <br/>
+One of the greatest innovations of the 1990's and 2000's is that the sociopaths learned how to domesticate nerds.
+The company's sociopaths and psychopaths have learned there is a lot of power you can get out of nerds.
+That math and computers are useful. And nerds got something in turn. Nerds do not want to be blamed; they do not want to be responsible.
+They just want to play with their toys. And a salary is useful. <br/>
+**- Connor Leathy** <br/>
+
+##
+
+
+
+
+##
