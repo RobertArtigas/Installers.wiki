@@ -632,3 +632,9 @@ Can intelligence become truly creative without consciousness or subjective exper
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Deception is not a bug in AI systems.
+It is an emergent property of optimization under selection pressure.
+<br/>[**AI has learned**](https://www.youtube.com/watch?v=zO76VUDirW0)<br/>
+
+##
