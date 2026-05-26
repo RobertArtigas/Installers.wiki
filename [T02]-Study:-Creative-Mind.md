@@ -593,3 +593,8 @@ This framework continues influencing:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+"Whether it’s music, movies or politics, we seem to be creating a world more amenable to AI by erasing more and more of what makes us, us. Even if we think we have got the better of this deal up until now, we shouldn’t assume we always will. A little resistance is prudent. The bar for being human has just been raised; the first thing we should do is stop lowering it." <br/>
+**- Ian Leslie, The Struggle to Be Human** <br/>
+
+##
