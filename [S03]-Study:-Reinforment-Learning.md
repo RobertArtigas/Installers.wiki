@@ -589,3 +589,14 @@ This framework underlies:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Just after he became CEO of Nike, Mark Parker called Steve Jobs for advice. "Is there anything Nike should do differently?" Parker asked. <br/>
+ <br/>
+"Just one thing," Jobs said. "Nike makes some of the best products in the world. Products that you lust after. But you also make a lot of crap. Just get rid of the crappy stuff and focus on the good stuff."  <br/>
+ <br/>
+"He was absolutely right," Parker said. "We had to edit."
+
+##
+
+"It is the set of the sails, not the direction of the wind, that determines which way we will go." <br/>
+**- Jim Rohn**
