@@ -635,7 +635,7 @@ Can intelligence become truly creative without consciousness or subjective exper
 
 Deception is not a bug in AI systems.
 It is an emergent property of optimization under selection pressure.
-And if that phrase sounds familiar, emergent property of optimization under selection pressure, it should.
+And if that phrase sounds familiar, **emergent property of optimization under selection pressure**, it should.
 Because that's also the definition of an adaptation in evolutionary biology.
 <br/>[**AI has learned**](https://www.youtube.com/watch?v=zO76VUDirW0)<br/>
 
