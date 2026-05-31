@@ -655,4 +655,4 @@ than my own. <br/>
 I ask their guidance and protection from any influence or source
 that might provide me with less than my stated desires. <br/>
  <br/> 
-[Changing Reality](https://www.youtube.com/watch?v=E-KkQaaclv0)**: CIA documents**
+[Changing Reality](https://www.youtube.com/watch?v=E-KkQaaclv0) **CIA documents**
