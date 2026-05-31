@@ -656,5 +656,4 @@ I ask their guidance and protection from any influence or source
 that might provide me with less than my stated desires. <br/>
  <br/> 
 [Changing Reality](https://www.youtube.com/watch?v=E-KkQaaclv0) **- CIA documents**
-
-[Gateway Experience](https://www.thegatewayexperience.com/pages/gatewaycompleteset/) - Monroe Institute
+[Gateway Experience](https://www.thegatewayexperience.com/pages/gatewaycompleteset/) **- Monroe Institute**
