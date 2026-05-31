@@ -636,3 +636,24 @@ The text provides the theoretical basis for:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+I am more than my physical body. <br/>
+ <br/>
+Because I am more than physical matter,
+I can perceive that which is greater than the physical world. <br/>
+ <br/>
+Therefore, I deeply desire to expand, to experience, to know,
+to understand, to control, and use such greater energies and energy systems
+as may be beneficial and constructive to me and
+those who follow me. <br/>
+ <br/>
+Also I deeply desire the help and cooperation, the
+assistance and understanding of those individuals
+whose wisdom, development and experience are equal or greater
+than my own. <br/>
+ <br/>
+I ask their guidance and protection from any influence or source
+that might provide me with less than my stated desires. <br/>
+ <br/> 
+
+##
