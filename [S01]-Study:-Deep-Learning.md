@@ -660,3 +660,4 @@ that might provide me with less than my stated desires. <br/>
 [Gateway Experience](https://www.thegatewayexperience.com/pages/gatewaycompleteset/) **- Monroe Institute** <br/>
 [Gateway Experience: Wave I](https://www.youtube.com/watch?v=HbXi_mqdTeU) **- Discovery** <br/>
 [Gateway Experience: Wave I](https://www.youtube.com/watch?v=M23GZCSC5dg) **- Introduction to Focus 10** <br/>
+[Gateway Experience: Wave I](https://www.youtube.com/watch?v=xGoX20Oipwo) **- Advanced Focus 10** <br/>
